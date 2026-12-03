@@ -1,0 +1,5 @@
+google-genai
+python-telegram-bot[job-queue]
+python-dotenv
+pytz
+flask
